@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "app-icon-68b1d045b47b573e6b101ca0.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -12,6 +13,7 @@
           "value" : "dark"
         }
       ],
+      "filename" : "app-icon-68b1d045b47b573e6b101ca0 1.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -23,6 +25,7 @@
           "value" : "tinted"
         }
       ],
+      "filename" : "app-icon-68b1d045b47b573e6b101ca0 2.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
